@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">CodeBeforeScroll</string>
+    <string name="accessibility_service_description">CodeBeforeScroll monitors which app is in the foreground to block social media apps until you solve a coding problem. This service does not collect or share any data.</string>
 </resources>
